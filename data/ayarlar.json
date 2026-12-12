@@ -1,0 +1,14 @@
+{
+    "isletme_adi": "Shima Men",
+    "acilis": "09:00",
+    "kapanis": "19:00",
+    "slot_dakika": 30,
+    "kapali_gunler": [
+        0
+    ],
+    "slogan": "İşimiz senin yeni stilin",
+    "alt_slogan": "Randevunu birkaç tıkla al, sıra beklemeden gel.",
+    "adres": "Alsancak, İzmir",
+    "telefon": "0232 000 00 00",
+    "randevu_gun_sayisi": 3
+}

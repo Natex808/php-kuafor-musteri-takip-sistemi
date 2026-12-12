@@ -1,0 +1,68 @@
+[
+    {
+        "id": "r1a2b3c4d5e6",
+        "ad": "Ahmet Demir",
+        "telefon": "05550000001",
+        "hizmet_id": "h1",
+        "hizmet_ad": "Saç Kesimi",
+        "fiyat": 300,
+        "sure": 30,
+        "tarih": "2026-12-26",
+        "saat": "10:00",
+        "durum": "onaylandi",
+        "olusturma": "2026-12-12 21:15"
+    },
+    {
+        "id": "r2b3c4d5e6f7",
+        "ad": "Ahmet Demir",
+        "telefon": "05550000002",
+        "hizmet_id": "h1,h4",
+        "hizmet_ad": "Saç Kesimi + Saç Boyama",
+        "fiyat": 1000,
+        "sure": 120,
+        "tarih": "2026-12-26",
+        "saat": "14:00",
+        "durum": "bekliyor",
+        "olusturma": "2026-12-12 21:40"
+    },
+    {
+        "id": "r3c4d5e6f7a8",
+        "ad": "Mehmet Yıldız",
+        "telefon": "05550000003",
+        "hizmet_id": "h2",
+        "hizmet_ad": "Sakal Tıraşı",
+        "fiyat": 150,
+        "sure": 30,
+        "tarih": "2026-12-28",
+        "saat": "11:30",
+        "durum": "bekliyor",
+        "olusturma": "2026-12-12 22:05"
+    },
+    {
+        "id": "r4d5e6f7a8b9",
+        "ad": "Can Öztürk",
+        "telefon": "05550000004",
+        "hizmet_id": "h3",
+        "hizmet_ad": "Saç + Sakal",
+        "fiyat": 400,
+        "sure": 60,
+        "tarih": "2026-12-28",
+        "saat": "16:00",
+        "durum": "iptal",
+        "olusturma": "2026-12-12 22:30"
+    },
+    {
+        "id": "e5f6a7b8c9d0",
+        "tur": "elle",
+        "ad": "Telefonla — Örnek Müşteri",
+        "telefon": "",
+        "hizmet_id": "",
+        "hizmet_ad": "Dolu (elle)",
+        "fiyat": 0,
+        "sure": 30,
+        "tarih": "2026-12-26",
+        "saat": "12:00",
+        "durum": "onaylandi",
+        "olusturma": "2026-12-12 22:45"
+    }
+]

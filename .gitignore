@@ -1,0 +1,11 @@
+# macOS / editör dosyaları
+.DS_Store
+.vscode/
+.idea/
+
+# Yazma sırasında oluşan geçici dosyalar
+data/*.tmp
+
+# Gizli yapılandırma (projede şu an yok, ileride eklenirse)
+.env
+*.log

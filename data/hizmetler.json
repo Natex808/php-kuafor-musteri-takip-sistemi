@@ -1,0 +1,37 @@
+[
+    {
+        "id": "h1",
+        "ad": "Saç Kesimi",
+        "sure": 30,
+        "fiyat": 300,
+        "ek": false
+    },
+    {
+        "id": "h2",
+        "ad": "Sakal Tıraşı",
+        "sure": 30,
+        "fiyat": 150,
+        "ek": false
+    },
+    {
+        "id": "h3",
+        "ad": "Saç + Sakal",
+        "sure": 60,
+        "fiyat": 400,
+        "ek": false
+    },
+    {
+        "id": "h4",
+        "ad": "Saç Boyama",
+        "sure": 90,
+        "fiyat": 700,
+        "ek": true
+    },
+    {
+        "id": "b9dfedf154c3",
+        "ad": "Çocuk Kesimi",
+        "sure": 30,
+        "fiyat": 200,
+        "ek": false
+    }
+]
