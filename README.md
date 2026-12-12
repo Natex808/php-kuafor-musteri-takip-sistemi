@@ -3,7 +3,7 @@
 İzmir Ekonomi Üniversitesi · İnternet Programcılığı II dönem projesi.
 PHP + JSON dosyaları + localStorage ile yazılmış, veritabanı ve framework kullanmayan bir kuaför randevu uygulaması.
 
-**GitHub:** https://github.com/KULLANICI-ADI/kuafor  ← *(kendi repo bağlantınızı yazın)*
+**GitHub:** https://github.com/Natex808/php-kuafor-musteri-takip-sistemi
 
 ## Projenin amacı
 
